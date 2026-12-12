@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+body{font:13px system-ui;width:300px;margin:10px}
+textarea{width:100%;height:90px;box-sizing:border-box}
+label{display:block;margin-top:8px}
+input[type=number],input[type=text]{width:100%;box-sizing:border-box}
+button{margin-top:8px}
+.on{color:#2e9e4f}.off{color:#888}.err{color:#c0392b}
+ul{padding-left:16px;margin:4px 0}
+</style></head><body>
+<b>Nicknames to watch</b> (one per line)
+<textarea id="watch" placeholder="@nickname"></textarea>
+<label>IMVU user ID <input type="text" id="userId" placeholder="e.g. 123456789 (the number in user-XXXX)"></label>
+<label>Check every (minutes, min 0.5) <input type="number" id="interval" step="0.5" min="0.5"></label>
+<button id="save">Save</button> <button id="now">Check now</button>
+<div id="err" class="err"></div>
+<ul id="status"></ul>
+<div id="nf" class="off"></div>
+<script src="popup.js"></script>
+</body></html>
